@@ -16,196 +16,375 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Patrick+Hand&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Patrick+Hand&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { margin: 0; background: #F9F7F1; }
+        a { color: #2D3436; }
+        a:hover { color: #A84F06; }
+
+        html.sa-ready [data-sa] {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+            transition-delay: var(--sa-delay, 0ms);
+            will-change: opacity, transform;
+        }
+        html.sa-ready [data-sa="scale"] {
+            transform: translateY(18px) scale(0.98);
+        }
+        html.sa-ready [data-sa].sa-in {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        [data-sa-parallax] {
+            transition: transform 0.14s ease-out;
+            will-change: transform;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            html.sa-ready [data-sa] {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+            [data-sa-parallax] {
+                transform: none !important;
+                transition: none;
+            }
+        }
+    </style>
 </head>
 <body>
 
-    <!-- Background Doodles -->
-    <div class="doodle-bg"></div>
+<div style="background: #F9F7F1; color: #2D3436; font-family: Nunito, system-ui, sans-serif; font-size: 17px; line-height: 1.6; padding-bottom: 48px">
 
-    <nav class="navbar">
-        <a href="#home" class="nav-brand">
-            <img src="images/logo.png" alt="T10i Logo" class="nav-logo">
-        </a>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#interests">Side Quests</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+<header style="max-width: 1120px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; text-decoration: none">
+<img src="images/logo.png" alt="T10i Logo" style="height: 38px; width: auto; object-fit: contain">
+</a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; font-family: 'Patrick Hand'; font-size: 19px">
+<a href="#work" style="text-decoration: none">Work</a>
+<a href="#ai" style="text-decoration: none">AI</a>
+<a href="#projects" style="text-decoration: none">Projects</a>
+<a href="#about" style="text-decoration: none">About</a>
+<a href="#contact" style="text-decoration: none">Contact</a>
+<a href="Thanga_Balaji_S_Resume.pdf" target="_blank" rel="noopener noreferrer" style="text-decoration: none; padding: 8px 16px; border: 2px solid #2D3436; border-radius: 8px; background: #FFFFFF; box-shadow: 3px 3px 0 #2D3436">Resume</a>
+</nav>
+</header>
 
-    <main>
-        <section id="home" class="hero-section">
-            <div class="hero-content">
-                <div class="logo-container">
-                    <img src="images/logo.png" alt="T10i Character" class="main-logo">
-                </div>
-                <h1>Hi, I'm <span class="t-orange">T</span><span class="t-blue">1</span><span class="t-orange">0</span><span class="t-blue">i</span>!</h1>
-                <p class="tagline">Engineer & Builder — I ship things people actually use.</p>
-                <p class="sub-tagline">8+ years shipping production software. But the stuff I'm proudest of? The tools I build for myself and put out into the world.</p>
-                <a href="#projects" class="cta-button">See What I've Built</a>
-            </div>
-        </section>
+<section id="top" style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'Patrick Hand'; font-size: 24px; color: #A84F06">Hi, I'm T10i.</p>
+<h1 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: clamp(44px, 6vw, 72px); line-height: 1.02">Thanga Balaji</h1>
+<p style="margin: 0; font-family: Fredoka; font-weight: 500; font-size: 26px">Lead Full-Stack Engineer, Chennai</p>
+<p style="margin: 0; max-width: 580px; font-size: 19px; color: #4A5254">I take products from idea to production on React, Node.js and MongoDB, and build the LLM features that live inside them. 8+ years shipping software people use every day, most of it as a founding engineer.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 12px">
+<a href="Thanga_Balaji_S_Resume.pdf" target="_blank" rel="noopener noreferrer" style="padding: 12px 24px; border: 2px solid #2D3436; border-radius: 10px; background: #1F6FD1; color: #FFFFFF; font-family: Fredoka; font-weight: 500; font-size: 19px; text-decoration: none; box-shadow: 4px 4px 0 #2D3436">Download resume</a>
+<a href="#contact" style="padding: 12px 24px; border: 2px solid #2D3436; border-radius: 10px; background: #FFFFFF; font-family: Fredoka; font-weight: 500; font-size: 19px; text-decoration: none; box-shadow: 4px 4px 0 #2D3436">Email me</a>
+<a href="https://github.com/ThangaBalajiS" style="font-family: 'Patrick Hand'; font-size: 19px; padding: 10px 4px" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.linkedin.com/in/thangabalajis/" style="font-family: 'Patrick Hand'; font-size: 19px; padding: 10px 4px" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</div>
+</div>
+<div data-sa-parallax="" style="flex: 1 1 300px; display: flex; justify-content: center">
+<img src="images/logo.png" alt="T10i Mascot" style="max-width: 420px; width: 100%; height: auto; object-fit: contain; filter: drop-shadow(10px 10px 0px rgba(45, 52, 54, 0.16))">
+</div>
+</section>
 
-        <section id="about" class="content-section">
-            <h2>Who am I?</h2>
-            <div class="card about-card">
-                <p>
-                    I'm a builder at heart and a full-stack engineer by trade. I've spent the last 8+ years
-                    shipping production software on the MERN stack, most recently as a lead engineer taking
-                    features from idea to production at scale.
-                </p>
-                <p>
-                    These days a lot of that work involves <strong>AI</strong> — orchestrating LLMs into real products,
-                    building MCP servers, and wiring up agentic workflows. But my favorite kind of engineering is the kind
-                    nobody assigns me: the browser extension I built because my own tabs were a mess, the invoicing tool
-                    I made because I got tired of ugly PDFs.
-                </p>
-                <p>
-                    When I'm not building, I'm usually with my son <strong>Paari</strong>, or chasing one of my many
-                    <strong>Side Quests</strong> (scroll down — they get weird).
-                </p>
-                <div class="tech-stack">
-                    <span class="tech-badge">MongoDB</span>
-                    <span class="tech-badge">Express</span>
-                    <span class="tech-badge">React</span>
-                    <span class="tech-badge">Node.js</span>
-                    <span class="tech-badge">Next.js</span>
-                    <span class="tech-badge">TypeScript</span>
-                    <span class="tech-badge">AI Orchestration</span>
-                    <span class="tech-badge">LLMs / MCP</span>
-                    <span class="tech-badge">Chrome Extensions</span>
-                </div>
-            </div>
-        </section>
+<section aria-label="Highlights" style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 0; display: flex; flex-wrap: wrap; gap: 20px">
+<div data-sa="" style="flex: 1 1 220px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 20px 22px; box-shadow: 5px 5px 0 #FF9F43">
+<div style="font-family: Fredoka; font-weight: 600; font-size: 40px; line-height: 1.1">400K+</div>
+<div style="color: #4A5254">live landing pages, all at 90+ PageSpeed</div>
+</div>
+<div data-sa="" data-sa-delay="70" style="flex: 1 1 220px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 20px 22px; box-shadow: 5px 5px 0 #54A0FF">
+<div style="font-family: Fredoka; font-weight: 600; font-size: 40px; line-height: 1.1">1M+</div>
+<div style="color: #4A5254">emails a month, governed by a quota service</div>
+</div>
+<div data-sa="" data-sa-delay="140" style="flex: 1 1 220px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 20px 22px; box-shadow: 5px 5px 0 #FF9F43">
+<div style="font-family: Fredoka; font-weight: 600; font-size: 40px; line-height: 1.1">1,000+</div>
+<div style="color: #4A5254">weekly users on my Chrome extension</div>
+</div>
+<div data-sa="" data-sa-delay="210" style="flex: 1 1 220px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 20px 22px; box-shadow: 5px 5px 0 #54A0FF">
+<div style="font-family: Fredoka; font-weight: 600; font-size: 40px; line-height: 1.1">8+ yrs</div>
+<div style="color: #4A5254">shipping production software</div>
+</div>
+</section>
 
-        <section id="projects" class="content-section">
-            <h2>Stuff I've Made</h2>
-            <p class="projects-intro">Real tools, shipped and maintained. Some have thousands of users; all of them started as "wouldn't it be nice if&hellip;"</p>
-            <div class="projects-grid">
-                <article class="project-card flagship">
-                    <h3>Infinite Tabs Manager</h3>
-                    <p class="project-hook">A privacy-first browser extension that turns tab chaos into calm.</p>
-                    <p>Save, group, and restore your tabs from one minimal dashboard — and cut browser memory usage by up to <strong>96%</strong>. Smart grouping bundles tabs by site (or dumps them all in a click), and audible tabs are automatically skipped so your music never stops. Built for Chrome and Firefox, with zero data collection.</p>
-                    <div class="stat-badges">
-                        <span class="stat-badge"><strong>1,000+</strong> weekly active users</span>
-                        <span class="stat-badge">up to <strong>96%</strong> less memory</span>
-                    </div>
-                    <div class="project-tags">
-                        <span class="project-tag">Chrome Extension APIs</span>
-                        <span class="project-tag">JavaScript</span>
-                        <span class="project-tag">Chrome + Firefox</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/ThangaBalajiS/OrganizeTabs" target="_blank" rel="noopener noreferrer">Code</a>
-                        <a href="https://thangabalajis.github.io/OrganizeTabs/" target="_blank" rel="noopener noreferrer">About</a>
-                        <a href="https://chromewebstore.google.com/detail/infinite-tabs-manager/hjpahkeoabpccidknfdepajnfjncjiep" target="_blank" rel="noopener noreferrer">Chrome Store</a>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <h3>T10i Quotes</h3>
-                    <p class="project-hook">Professional quotes & invoices → instant PDF, zero friction.</p>
-                    <p>A fast, no-nonsense tool for generating clean quotes and invoices with instant PDF export. Built for speed with Next.js 15 and Tailwind CSS — the kind of utility I wanted to exist, so I made it.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Next.js 15</span>
-                        <span class="project-tag">Tailwind CSS</span>
-                        <span class="project-tag">PDF generation</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/ThangaBalajiS/quotation-maker/tree/release" target="_blank" rel="noopener noreferrer">Code</a>
-                        <a href="https://quotes.t10i.in" target="_blank" rel="noopener noreferrer">Live</a>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <h3>WhatsApp Cloud Dashboard</h3>
-                    <p class="project-hook">Send & receive WhatsApp messages — no webhook server required.</p>
-                    <p>A free dashboard for WhatsApp Cloud API users to receive and send messages without standing up their own webhook infrastructure. The backend-heavy side project where I get to own the messaging plumbing end to end.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">TypeScript</span>
-                        <span class="project-tag">WhatsApp Cloud API</span>
-                        <span class="project-tag">Node.js</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/ThangaBalajiS/whatsapp-cloud-app" target="_blank" rel="noopener noreferrer">Code</a>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <h3>Highkey</h3>
-                    <p class="project-hook">Stop clicking. Start binding.</p>
-                    <p>A Chrome extension for people who'd rather not touch the mouse. Assign custom keyboard shortcuts to any element on a page through a visual picker — no CSS or code required.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Chrome Extension APIs</span>
-                        <span class="project-tag">TypeScript</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/ThangaBalajiS/highkey" target="_blank" rel="noopener noreferrer">Code</a>
-                        <a href="https://chromewebstore.google.com/detail/highkey-the-visual-binder/menkgmpdjcoogmhpfdodaiddbgjeepie" target="_blank" rel="noopener noreferrer">Chrome Store</a>
-                    </div>
-                </article>
-            </div>
-            <p class="projects-footer">More experiments live on <a href="https://github.com/ThangaBalajiS" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
-        </section>
+<section id="work" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 28px">
+<div data-sa="" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<h2 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 40px; background: #FCE3C7; padding: 2px 14px; transform: rotate(-1.5deg)">Work I've shipped</h2>
+<p style="margin: 0; font-family: 'Patrick Hand'; font-size: 21px; color: #4A5254">Built, shipped and owned end to end.</p>
+</div>
 
-        <section id="interests" class="content-section">
-            <h2>Side Quests</h2>
-            <div class="interests-grid">
-                <div class="interest-card">
-                    <span class="interest-icon">♟️</span>
-                    <h3>Chess</h3>
-                    <p>Up for a game? Challenge me: <a href="https://www.chess.com/member/kaalisaga" target="_blank" rel="noopener noreferrer"><strong>kaalisaga</strong></a></p>
-                </div>
-                <div class="interest-card">
-                    <span class="interest-icon">🔭</span>
-                    <h3>Astronomy</h3>
-                    <p>Saturn's rings and Jupiter's moons through my telescope.</p>
-                </div>
-                <div class="interest-card">
-                    <span class="interest-icon">🏃</span>
-                    <h3>Half Marathon</h3>
-                    <p>Chasing a faster finish time.</p>
-                </div>
-                <div class="interest-card">
-                    <span class="interest-icon">🃏</span>
-                    <h3>Card Throwing</h3>
-                    <p>An oddly specific party trick I keep sharpening.</p>
-                </div>
-                <div class="interest-card">
-                    <span class="interest-icon">🎸</span>
-                    <h3>Music</h3>
-                    <p>Learning <strong>guitar</strong> & <strong>piano</strong>.</p>
-                </div>
-                <div class="interest-card">
-                    <span class="interest-icon">🍛</span>
-                    <h3>Chennai Staples</h3>
-                    <p>If it's not <strong>Ambur Star Biryani</strong>, it's probably <strong>McDonald's</strong>.</p>
-                </div>
-            </div>
-        </section>
+<article data-sa="" style="background: #FFFFFF; border: 2px solid #2D3436; border-radius: 16px; padding: 32px; box-shadow: 7px 7px 0 #FF9F43; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px">
+<div>
+<h3 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 30px">Swipe Pages</h3>
+<p style="margin: 0; font-family: Fredoka; font-weight: 500; font-size: 19px; color: #4A5254">Founding Engineer, Lead Full-Stack</p>
+</div>
+<p style="margin: 0; font-family: 'Patrick Hand'; font-size: 19px; color: #4A5254">2020 to 2026</p>
+</div>
+<p style="margin: 0; max-width: 820px">A SaaS landing page and marketing platform. I joined early and built and scaled its production systems end to end, from the page renderer to the servers it runs on.</p>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; max-width: 900px">
+<li>Scaled the platform to <strong>400K+ live pages</strong>, all holding 90+ PageSpeed scores.</li>
+<li>Rewrote the swipe and velocity logic of an 800-line carousel library so it stayed smooth on iOS low-power mode and older Android phones.</li>
+<li>Email at scale: <strong>1M+ emails a month</strong>, governed by a quota service.</li>
+<li>Owned the infra: Docker images shipped to DigitalOcean through GitHub Actions and Bitbucket Pipelines, plus self-hosted RabbitMQ and ClickHouse.</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">React</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">Node.js</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">TypeScript</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">MongoDB</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">Redis</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">RabbitMQ</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">BullMQ</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">ClickHouse</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">Docker</span>
+<span style="font-family: 'Patrick Hand'; font-size: 16px; padding: 3px 12px; border: 1.5px solid #2D3436; border-radius: 999px">DigitalOcean</span>
+</div>
+</article>
 
-        <section id="contact" class="content-section">
-            <h2>Let's Chat</h2>
-            <div class="card contact-card">
-                <p>Got a project? A bug? A coffee recommendation? Reach out on social media!</p>
-                <div class="social-links">
-                    <a href="https://github.com/ThangaBalajiS" class="social-icon" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://x.com/goldenbalaji" class="social-icon" target="_blank" rel="noopener noreferrer">X</a>
-                    <a href="https://www.linkedin.com/in/thangabalajis/" class="social-icon" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://www.instagram.com/t10i.in" class="social-icon" target="_blank" rel="noopener noreferrer">Instagram</a>
-                </div>
-            </div>
-        </section>
-    </main>
+<article data-sa="" style="background: #FFFFFF; border: 2px solid #2D3436; border-radius: 16px; padding: 28px 32px; box-shadow: 7px 7px 0 #54A0FF; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px">
+<div style="flex: 1 1 520px; min-width: 0">
+<h3 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 26px">OneTap</h3>
+<p style="margin: 0 0 8px; font-family: Fredoka; font-weight: 500; font-size: 18px; color: #4A5254">Lead Full-Stack Engineer (Contract)</p>
+<p style="margin: 0">Full-stack product work for a US-based check-in SaaS, on a TypeScript codebase with a distributed team.</p>
+</div>
+<p style="margin: 0; font-family: 'Patrick Hand'; font-size: 19px; color: #4A5254">2026 to now</p>
+</article>
+</section>
 
-    <footer>
-        <p>&copy; <span id="current-year">2026</span> <span class="t-orange">T</span><span class="t-blue">1</span><span class="t-orange">0</span><span class="t-blue">i</span>. Made with ❤️ and ☕.</p>
-    </footer>
+<section id="ai" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 28px">
+<div data-sa="" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<h2 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 40px; background: #FCE3C7; padding: 2px 14px; transform: rotate(1deg)">AI in production</h2>
+<p style="margin: 0; font-family: 'Patrick Hand'; font-size: 21px; color: #4A5254">Shipped at Swipe Pages, not just demoed.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div data-sa="" style="flex: 1 1 460px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 24px">
+<h3 style="margin: 0 0 6px; font-family: Fredoka; font-weight: 600; font-size: 22px">AI page builder agent</h3>
+<p style="margin: 0; color: #4A5254">An AI agent inside the product that builds landing pages.</p>
+</div>
+<div data-sa="" data-sa-delay="70" style="flex: 1 1 460px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 24px">
+<h3 style="margin: 0 0 6px; font-family: Fredoka; font-weight: 600; font-size: 22px">Remote MCP server</h3>
+<p style="margin: 0; color: #4A5254">Lets AI assistants work with the product directly over the Model Context Protocol.</p>
+</div>
+<div data-sa="" data-sa-delay="140" style="flex: 1 1 460px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 24px">
+<h3 style="margin: 0 0 6px; font-family: Fredoka; font-weight: 600; font-size: 22px">Semantic field mapping</h3>
+<p style="margin: 0; color: #4A5254">Matches form fields to the right destination fields using OpenAI text embeddings.</p>
+</div>
+<div data-sa="" data-sa-delay="210" style="flex: 1 1 460px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 24px">
+<h3 style="margin: 0 0 6px; font-family: Fredoka; font-weight: 600; font-size: 22px">LLM orchestration</h3>
+<p style="margin: 0; color: #4A5254">Gemini and Claude models through Google Vertex AI, wired into real product workflows.</p>
+</div>
+</div>
+<p data-sa="" style="margin: 0; font-family: 'Patrick Hand'; font-size: 19px; color: #4A5254">Learning on the side right now: Python, FastAPI and LangGraph.</p>
+</section>
 
+<section id="client-work" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 28px">
+<div data-sa="" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<h2 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 40px; background: #FCE3C7; padding: 2px 14px; transform: rotate(-1deg)">Client work</h2>
+<p style="margin: 0; font-family: 'Patrick Hand'; font-size: 21px; color: #4A5254">One customer, one real problem, owned end to end.</p>
+</div>
+<article data-sa="" style="background: #FFFFFF; border: 2px solid #2D3436; border-radius: 16px; padding: 32px; box-shadow: 7px 7px 0 #FF9F43; display: flex; flex-direction: column; gap: 18px">
+<h3 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 28px">WhatsApp automation for Solar Captures</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 280px">
+<p style="margin: 0 0 4px; font-family: 'Patrick Hand'; font-size: 19px; color: #A84F06">The problem</p>
+<p style="margin: 0">The team was manually replying to every incoming WhatsApp message and handling inquiries by hand.</p>
+</div>
+<div style="flex: 1 1 280px">
+<p style="margin: 0 0 4px; font-family: 'Patrick Hand'; font-size: 19px; color: #A84F06">What I built</p>
+<p style="margin: 0">A self-hosted WhatsApp automation platform on the WhatsApp Cloud API with a flow builder for templated responses and in-chat appointment booking via WhatsApp Flows.</p>
+</div>
+<div style="flex: 1 1 280px">
+<p style="margin: 0 0 4px; font-family: 'Patrick Hand'; font-size: 19px; color: #A84F06">The result</p>
+<p style="margin: 0">Templated responses run automatically, and customers can check available dates and book appointments directly inside WhatsApp without leaving the chat.</p>
+</div>
+</div>
+</article>
+</section>
+
+<section id="projects" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 28px">
+<div data-sa="" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<h2 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 40px; background: #FCE3C7; padding: 2px 14px; transform: rotate(1.5deg)">Things I build for fun</h2>
+<p style="margin: 0; font-family: 'Patrick Hand'; font-size: 21px; color: #4A5254">Tools I wanted to exist, so I made them. One has 1,000+ weekly users.</p>
+</div>
+<article data-sa="" style="background: #FFFFFF; border: 2px solid #2D3436; border-radius: 16px; padding: 32px; box-shadow: 7px 7px 0 #FF9F43; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 28px">Infinite Tabs Manager</h3>
+<p style="margin: 0; font-family: 'Patrick Hand'; font-size: 21px; color: #1F6FD1">A privacy-first browser extension that turns tab chaos into calm.</p>
+<p style="margin: 0; max-width: 820px">Save, group and restore tabs from one dashboard. Groups tabs by site, skips tabs playing audio, and collects zero data. Chrome and Firefox.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span style="font-family: 'Patrick Hand'; font-size: 17px; padding: 4px 14px; border: 1.5px solid #1F6FD1; border-radius: 8px; background: #EAF3FF">1,000+ weekly active users</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; font-family: 'Patrick Hand'; font-size: 19px">
+<a href="https://github.com/ThangaBalajiS/OrganizeTabs" style="padding: 6px 0" target="_blank" rel="noopener noreferrer">Code</a>
+<a href="https://chromewebstore.google.com/detail/infinite-tabs-manager/hjpahkeoabpccidknfdepajnfjncjiep" style="padding: 6px 0" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+</div>
+</article>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<article data-sa="" style="flex: 1 1 300px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 24px; box-shadow: 5px 5px 0 #54A0FF; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 22px">T10i Quotes</h3>
+<p style="margin: 0; color: #4A5254">Clean quotes and invoices with instant PDF export. Next.js 15 and Tailwind CSS.</p>
+<div style="display: flex; gap: 18px; font-family: 'Patrick Hand'; font-size: 19px; margin-top: auto">
+<a href="https://github.com/ThangaBalajiS/quotation-maker/tree/release" style="padding: 6px 0" target="_blank" rel="noopener noreferrer">Code</a>
+<a href="https://quotes.t10i.in/" style="padding: 6px 0" target="_blank" rel="noopener noreferrer">Live</a>
+</div>
+</article>
+<article data-sa="" data-sa-delay="80" style="flex: 1 1 300px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 24px; box-shadow: 5px 5px 0 #54A0FF; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 22px">WhatsApp Cloud Dashboard</h3>
+<p style="margin: 0; color: #4A5254">Send and receive WhatsApp Cloud API messages without running your own webhook server. TypeScript and Node.js.</p>
+<div style="display: flex; gap: 18px; font-family: 'Patrick Hand'; font-size: 19px; margin-top: auto">
+<a href="https://github.com/ThangaBalajiS/whatsapp-cloud-app" style="padding: 6px 0" target="_blank" rel="noopener noreferrer">Code</a>
+</div>
+</article>
+<article data-sa="" data-sa-delay="160" style="flex: 1 1 300px; background: #FFFFFF; border: 2px solid #2D3436; border-radius: 14px; padding: 24px; box-shadow: 5px 5px 0 #54A0FF; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 22px">Highkey</h3>
+<p style="margin: 0; color: #4A5254">Assign keyboard shortcuts to any element on a page with a visual picker. No code needed.</p>
+<div style="display: flex; gap: 18px; font-family: 'Patrick Hand'; font-size: 19px; margin-top: auto">
+<a href="https://github.com/ThangaBalajiS/highkey" style="padding: 6px 0" target="_blank" rel="noopener noreferrer">Code</a>
+<a href="https://chromewebstore.google.com/detail/highkey-the-visual-binder/menkgmpdjcoogmhpfdodaiddbgjeepie" style="padding: 6px 0" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+</div>
+</article>
+</div>
+<p data-sa="" style="margin: 0; font-family: 'Patrick Hand'; font-size: 19px; color: #4A5254">More experiments on <a href="https://github.com/ThangaBalajiS" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+</section>
+
+<section id="about" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 0; display: flex; flex-wrap: wrap; gap: 40px">
+<div data-sa="" style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<h2 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 40px; background: #FCE3C7; padding: 2px 14px; transform: rotate(-1.5deg)">Who am I?</h2>
+<p style="margin: 0">A builder at heart and a full-stack engineer by trade. My favourite engineering is the kind nobody assigns me: the tab manager I built because my own tabs were a mess, the invoicing tool I made because I was tired of ugly PDFs.</p>
+<p style="margin: 0">When I'm not building, I'm with my son <strong>Paari</strong>, or off on a side quest.</p>
+</div>
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 12px">
+<p data-sa="" style="margin: 0; font-family: 'Patrick Hand'; font-size: 22px">Side quests</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span data-sa="" style="font-family: 'Patrick Hand'; font-size: 17px; padding: 6px 14px; border: 2px solid #2D3436; border-radius: 10px; background: #FFFFFF; box-shadow: 3px 3px 0 #54A0FF">Saturn and Jupiter through my telescope</span>
+<span data-sa="" data-sa-delay="50" style="font-family: 'Patrick Hand'; font-size: 17px; padding: 6px 14px; border: 2px solid #2D3436; border-radius: 10px; background: #FFFFFF; box-shadow: 3px 3px 0 #FF9F43">Half marathons</span>
+<span data-sa="" data-sa-delay="100" style="font-family: 'Patrick Hand'; font-size: 17px; padding: 6px 14px; border: 2px solid #2D3436; border-radius: 10px; background: #FFFFFF; box-shadow: 3px 3px 0 #54A0FF">Card throwing</span>
+</div>
+</div>
+</section>
+
+<section id="contact" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 0">
+<div data-sa="scale" style="background: #FFFFFF; border: 2px solid #2D3436; border-radius: 18px; padding: 44px 32px; box-shadow: 8px 8px 0 #54A0FF; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+<h2 style="margin: 0; font-family: Fredoka; font-weight: 600; font-size: 40px">Hiring, or need something built?</h2>
+<p style="margin: 0; font-size: 19px; color: #4A5254">Email is the fastest way to reach me.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 8px">
+<a href="mailto:thangabalajis@gmail.com" style="padding: 12px 24px; border: 2px solid #2D3436; border-radius: 10px; background: #1F6FD1; color: #FFFFFF; font-family: Fredoka; font-weight: 500; font-size: 19px; text-decoration: none; box-shadow: 4px 4px 0 #2D3436">thangabalajis@gmail.com</a>
+<a href="Thanga_Balaji_S_Resume.pdf" target="_blank" rel="noopener noreferrer" style="padding: 12px 24px; border: 2px solid #2D3436; border-radius: 10px; background: #FFFFFF; font-family: Fredoka; font-weight: 500; font-size: 19px; text-decoration: none; box-shadow: 4px 4px 0 #2D3436">Download resume</a>
+<a href="https://www.linkedin.com/in/thangabalajis/" style="padding: 12px 24px; border: 2px solid #2D3436; border-radius: 10px; background: #FFFFFF; font-family: Fredoka; font-weight: 500; font-size: 19px; text-decoration: none; box-shadow: 4px 4px 0 #2D3436" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</div>
+</div>
+</section>
+
+<footer data-sa="" style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-family: 'Patrick Hand'; font-size: 18px; color: #4A5254">
+<span>Thanga Balaji · t10i.in</span>
+<span style="display: flex; gap: 18px"><a href="https://github.com/ThangaBalajiS" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://x.com/goldenbalaji" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.instagram.com/t10i.in" target="_blank" rel="noopener noreferrer">Instagram</a></span>
+</footer>
+
+</div>
+
+    <!-- Scroll animations -->
     <script>
-        document.getElementById('current-year').textContent = new Date().getFullYear();
+    (function () {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            return;
+        }
+
+        var all = Array.prototype.slice.call(document.querySelectorAll('[data-sa]'));
+        if (!all.length) return;
+
+        var parallaxEl = document.querySelector('[data-sa-parallax]');
+        var observer = null;
+        var pendingTargets = [];
+        var rafId = 0;
+
+        function reveal(el) {
+            if (el.classList.contains('sa-in')) return;
+            el.classList.add('sa-in');
+            if (observer) observer.unobserve(el);
+            el.addEventListener('transitionend', function onEnd(e) {
+                if (e.target === el) {
+                    el.style.willChange = 'auto';
+                    el.removeEventListener('transitionend', onEnd);
+                }
+            });
+        }
+
+        function updateOnScroll() {
+            rafId = 0;
+            if (parallaxEl) {
+                var y = Math.max(0, window.scrollY || window.pageYOffset || 0);
+                var offset = Math.min(20, y * 0.045);
+                parallaxEl.style.transform = 'translateY(' + offset.toFixed(1) + 'px)';
+            }
+            if (pendingTargets.length) {
+                var vh = window.innerHeight || document.documentElement.clientHeight;
+                var stillPending = [];
+                for (var i = 0; i < pendingTargets.length; i++) {
+                    var el = pendingTargets[i];
+                    if (el.classList.contains('sa-in')) continue;
+                    if (el.getBoundingClientRect().top < vh * 0.95) {
+                        reveal(el);
+                    } else {
+                        stillPending.push(el);
+                    }
+                }
+                pendingTargets = stillPending;
+            }
+        }
+
+        function scheduleScrollUpdate() {
+            if (!rafId) {
+                rafId = window.requestAnimationFrame(updateOnScroll);
+            }
+        }
+
+        var vh = window.innerHeight || document.documentElement.clientHeight;
+        for (var i = 0; i < all.length; i++) {
+            var el = all[i];
+            var delay = el.getAttribute('data-sa-delay');
+            if (delay) {
+                el.style.setProperty('--sa-delay', delay + 'ms');
+            }
+            if (el.getBoundingClientRect().top < vh * 0.92) {
+                el.classList.add('sa-in');
+                el.style.willChange = 'auto';
+            } else {
+                pendingTargets.push(el);
+            }
+        }
+
+        document.documentElement.classList.add('sa-ready');
+
+        if ('IntersectionObserver' in window && pendingTargets.length) {
+            observer = new IntersectionObserver(function (entries) {
+                for (var j = 0; j < entries.length; j++) {
+                    var entry = entries[j];
+                    if (entry.isIntersecting || entry.boundingClientRect.top < 0) {
+                        reveal(entry.target);
+                    }
+                }
+            }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+            for (var k = 0; k < pendingTargets.length; k++) {
+                observer.observe(pendingTargets[k]);
+            }
+        } else {
+            for (var m = 0; m < pendingTargets.length; m++) {
+                reveal(pendingTargets[m]);
+            }
+            pendingTargets = [];
+        }
+
+        if (parallaxEl || pendingTargets.length) {
+            window.addEventListener('scroll', scheduleScrollUpdate, { passive: true });
+            window.addEventListener('resize', scheduleScrollUpdate, { passive: true });
+        }
+    })();
     </script>
 
     <!-- Analytics event tracking -->
@@ -223,14 +402,14 @@
             var text = (link.textContent || '').trim();
             var handled = false;
 
-            if (link.classList.contains('cta-button')) {
-                track('event', 'cta_click', { cta_text: text, section: 'hero' });
-                handled = true;
-            } else if (link.closest('.nav-links')) {
+            if (link.closest('header nav')) {
                 track('event', 'nav_click', { nav_target: link.getAttribute('href') });
                 handled = true;
-            } else if (link.closest('.project-links')) {
-                var card = link.closest('.project-card');
+            } else if (link.closest('#top') && (link.getAttribute('href') === 'Thanga_Balaji_S_Resume.pdf' || link.getAttribute('href') === '#contact')) {
+                track('event', 'cta_click', { cta_text: text, section: 'hero' });
+                handled = true;
+            } else if (link.closest('#projects article')) {
+                var card = link.closest('article');
                 var title = card && card.querySelector('h3') ? card.querySelector('h3').textContent.trim() : 'Unknown';
                 track('event', 'project_link_click', {
                     project_name: title,
@@ -238,12 +417,11 @@
                     link_url: link.href
                 });
                 handled = true;
-            } else if (link.closest('.social-links')) {
+            } else if (link.closest('#contact') || link.closest('footer')) {
                 track('event', 'social_click', { social_network: text, link_url: link.href });
                 handled = true;
             }
 
-            // Any remaining external link (e.g. Side Quests, GitHub footer)
             if (!handled && link.hostname && link.hostname !== location.hostname && /^https?:$/.test(link.protocol)) {
                 track('event', 'outbound_click', {
                     link_domain: link.hostname,
@@ -264,8 +442,8 @@
                         track('event', 'section_view', { section_id: id });
                     }
                 });
-            }, { threshold: 0.5 });
-            document.querySelectorAll('main section[id]').forEach(function (s) { observer.observe(s); });
+            }, { threshold: 0.35 });
+            document.querySelectorAll('section[id]').forEach(function (s) { observer.observe(s); });
         }
     })();
     </script>
